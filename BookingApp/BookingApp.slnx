@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BookingApp.csproj" />
+  <Project Path="BookingApp.Tests/BookingApp.Tests.csproj" />
+</Solution>
